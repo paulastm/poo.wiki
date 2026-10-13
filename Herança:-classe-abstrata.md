@@ -35,8 +35,8 @@ public class MainAbs {
         Cachorro cc = new Cachorro("Rex");
         cc.emitirSom();
 
-        Gato gg = new Gato("Mingau");
-        gg.emitirSom();
+        //Gato gg = new Gato("Mingau");
+        //gg.emitirSom();
 
     }
 }
