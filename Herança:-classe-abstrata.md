@@ -1,6 +1,6 @@
 Exemplos para aula de classe abstrata.
 **1. Classe Animal**
-`
+```
 public abstract class Animal {
     protected String nome;
     public Animal(String  nome) {
@@ -11,10 +11,10 @@ public abstract class Animal {
     public abstract void emitirSom() ;
     
 }
-`
+```
 
 **2. Classe Cachorro**
-`
+```
 public class Cachorro extends Animal{
     public Cachorro(String nome){
         super(nome);
@@ -27,10 +27,9 @@ public class Cachorro extends Animal{
     }
     
 }
-`
+```
 **3. Classe de Teste**
-`
-
+```
 public class MainAbs {
     public static void main(String[] args) {
         Cachorro cc = new Cachorro("Rex");
@@ -41,4 +40,4 @@ public class MainAbs {
 
     }
 }
-`
+```
