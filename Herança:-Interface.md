@@ -54,4 +54,12 @@ public class CarroVoador extends Veiculo implements Dirigivel, Voador {
 ```
 ### 5. Main
 ```
+public class Main {
+    public static void main(String[] args) {
+        CarroVoador objCarroVoador = new CarroVoador("SkyCar X");
+        objCarroVoador.exibirModelo();
+        objCarroVoador.dirigir();;
+        objCarroVoador.voar();
+    }
+}
 ```
