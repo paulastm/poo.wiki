@@ -17,12 +17,40 @@ public class Veiculo {
 ```
 ###  2. Interface Voador
 ```
+public interface Voador {
+
+    void voar();
+}
 ```
 ### 3. Interface Dirigivel
 ```
+public interface Dirigivel {
+    void dirigir();
+}
+
 ```
-### 4. Classe CarroVoador (classe filha)
+### 4. Classe CarroVoador **(classe filha**)
 ```
+//classe filha herda de Veiculo e implementa 2 interfaces
+public class CarroVoador extends Veiculo implements Dirigivel, Voador {
+    public CarroVoador(String modelo){
+        super(modelo);
+
+    }
+    @Override
+    public void dirigir() {
+        System.out.println(modelo + "está dirigindo na estrada.");
+        
+    }
+
+    @Override
+    public void voar() {
+        System.out.println(modelo+"está voando.");
+        
+    }
+    
+}
+
 ```
 ### 5. Main
 ```
