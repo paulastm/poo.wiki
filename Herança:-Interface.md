@@ -18,7 +18,6 @@ public class Veiculo {
 ###  2. Interface Voador
 ```
 public interface Voador {
-
     void voar();
 }
 ```
@@ -35,8 +34,8 @@ public interface Dirigivel {
 public class CarroVoador extends Veiculo implements Dirigivel, Voador {
     public CarroVoador(String modelo){
         super(modelo);
-
     }
+
     @Override
     public void dirigir() {
         System.out.println(modelo + "está dirigindo na estrada.");
@@ -45,10 +44,8 @@ public class CarroVoador extends Veiculo implements Dirigivel, Voador {
 
     @Override
     public void voar() {
-        System.out.println(modelo+"está voando.");
-        
-    }
-    
+        System.out.println(modelo+"está voando.");        
+    }  
 }
 
 ```
