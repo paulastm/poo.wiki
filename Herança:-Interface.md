@@ -1,5 +1,5 @@
 Exemplo para aula de herança múltipla.\
-**Herança múltipla**: É a capacidade de uma classe herdar características (atributos e comportamentos) de mais de uma classe pai ao mesmo tempo.\
+**Herança múltipla**: É a capacidade de uma classe herdar características (atributos e comportamentos) de mais de uma classe pai ao mesmo tempo.
 **Interface**: recurso da linguagem java para implementar herança múltipla.\
 ### 1. Classe Veículo
 ###  2. Interface Voador
