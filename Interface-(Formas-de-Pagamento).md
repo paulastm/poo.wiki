@@ -1,11 +1,13 @@
 Exemplo: formas de pagamento; polimorfismo; interface.
+O código a seguir é somente uma ideia inicial.
+
 ```
 public interface Pagamento {
     void processarPagamento();
 }
 ```
 
-###2. classe Pix
+### 2. classe Pix
 ```
 public class Pix implements Pagamento {
     private String chavePix;
@@ -26,7 +28,7 @@ public class Pix implements Pagamento {
     }
 }
 ```
-###3. classe CartaoCredito
+### 3. classe CartaoCredito
 ```
 public class CartaoCredito implements Pagamento {
     private String nomeTitular, nroCartao;
@@ -49,6 +51,7 @@ public class CartaoCredito implements Pagamento {
     
 }
 ```
+### 4. Classe BoletoBancario
 ```
 public class BoletoBancario implements Pagamento {
     private String codigoBoleto;
@@ -69,6 +72,7 @@ public class BoletoBancario implements Pagamento {
 
 }
 ```
+### 5. Classe MainPagamento
 ```
 import java.util.Scanner;
 
