@@ -5,7 +5,7 @@ public interface Pagamento {
 }
 ```
 
-#2. classe Pix
+###2. classe Pix
 ```
 public class Pix implements Pagamento {
     private String chavePix;
@@ -25,6 +25,8 @@ public class Pix implements Pagamento {
         
     }
 }
+```
+###3. classe CartaoCredito
 ```
 public class CartaoCredito implements Pagamento {
     private String nomeTitular, nroCartao;
@@ -46,6 +48,8 @@ public class CartaoCredito implements Pagamento {
     }
     
 }
+```
+```
 public class BoletoBancario implements Pagamento {
     private String codigoBoleto;
     private double valorCompra;
@@ -64,7 +68,8 @@ public class BoletoBancario implements Pagamento {
     }
 
 }
-
+```
+```
 import java.util.Scanner;
 
 public class MainPagamento {
@@ -132,3 +137,4 @@ public class MainPagamento {
     }
     
 }
+```
