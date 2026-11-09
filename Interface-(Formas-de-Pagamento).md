@@ -1,9 +1,12 @@
 Exemplo: formas de pagamento; polimorfismo; interface.
-'''
+```
 public interface Pagamento {
     void processarPagamento();
 }
-'''
+```
+
+#2. classe Pix
+```
 public class Pix implements Pagamento {
     private String chavePix;
     private double valorCompra;
@@ -22,6 +25,7 @@ public class Pix implements Pagamento {
         
     }
 }
+```
 public class CartaoCredito implements Pagamento {
     private String nomeTitular, nroCartao;
     private double valorCompra;
