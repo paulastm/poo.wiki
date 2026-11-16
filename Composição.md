@@ -43,7 +43,7 @@ public class Time {
         }
     }
 }
-package proj_jogador;
+
 
 public class Principal {
     public static void main(String[] args) {
