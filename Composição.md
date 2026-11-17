@@ -62,3 +62,11 @@ public class Principal {
     }
 }
 ```
+
+Tarefa: incluir as seguintes funcionalidades
+* Construir um menu com o projeto de jogadores
+* Cadastro
+* Remover
+* Imprimir Lista
+* Pesquisador jogador
+* Sair
