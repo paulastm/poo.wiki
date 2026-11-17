@@ -1,4 +1,5 @@
-Time e Jogador
+Time e Jogador para exemplificar o relacionamento de **Composição**.
+**1. Classe Jogador**
 
 ```
 public class Jogador {
@@ -16,7 +17,7 @@ public class Jogador {
 }
 ```
 
-
+**2. Classe Time**
 ```
 import java.util.*;//para List
 
@@ -45,6 +46,8 @@ public class Time {
     }
 }
 ```
+
+**3. Principal**
 ```
 public class Principal {
     public static void main(String[] args) {
