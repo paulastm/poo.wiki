@@ -1,6 +1,6 @@
 Time e Jogador
 
-
+"""
 public class Jogador {
     private String nome, posicao;
 
@@ -14,7 +14,7 @@ public class Jogador {
         return "Nome "+this.nome+" Posicao "+this.posicao;
     }
 }
-
+"""
 
 
 import java.util.*;//para List
