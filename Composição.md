@@ -70,3 +70,6 @@ Tarefa: incluir as seguintes funcionalidades
 * Imprimir Lista
 * Pesquisador jogador
 * Sair
+
+
+Questão 2: AlunoRegular, ALunoBolsista e Turma.
