@@ -1,9 +1,10 @@
-Exemplo para interface.
-'''
+# Exemplo para interface.
+Completar a questão 1.
+```
 public interface Loja {
     double DESCONTO_PADRAO = 0.1;
     //equivale public static final double DESCONTO_PADRAO = 0.1;
     //em uma interface os atributos são sempre constantes.
     
 }
-'''
+```
