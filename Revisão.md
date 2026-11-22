@@ -1,4 +1,4 @@
-# Exemplo para interface.
+### Exemplo para interface.
 Completar a questão 1.
 ```
 public interface Loja {
