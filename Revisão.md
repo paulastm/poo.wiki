@@ -9,7 +9,7 @@ public interface Loja {
 }
 ```
 
-```
+```java
 class Produto implements Loja {
     private String nome;
     private double preco;
