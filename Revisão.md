@@ -8,3 +8,16 @@ public interface Loja {
     
 }
 ```
+
+```
+class Produto implements Loja {
+    private String nome;
+    private double preco;
+
+
+    public double calcularPrecoFinal(float valorInicial){
+        return valorInicial * DESCONTO_PADRAO;
+    }
+}
+//precisa concluir a atividade
+```
